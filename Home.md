@@ -3,7 +3,7 @@ Welcome to the may.github.io wiki!
 This my place to organize some guides and technical references about Android app development. 
 
 
-### Android 
+# Android 
 
 Very first, start with Google's Developer guide,  
 [Android Developer Guide](https://developer.android.com/guide)
@@ -48,7 +48,19 @@ Keep up to date with news in the Android universe.
 1. Retrofit 
 - Type-safe Http client that allows you to define your REST API as an interface. 
 
-2. Moshi 
-- Converts JSON into Java and Kotlin models. superior to GSON. 
+2. Gson, Moshi 
+- Converts JSON into Java and Kotlin models. Moshi is superior to GSON. 
 
+3. Glide 
+- Image loading
 
+4. ThreeTen 
+- Date and time handling 
+
+5. RxJava 
+- ReactiveX Api to chain asynchronous tasks and event into observable sequences. 
+
+6. Android KTX
+- A set of Kotlin extensions that wraps Android API
+ 
+ 
