@@ -5,6 +5,8 @@ This my place to organize some guides and technical references about Android app
 
 # Android 
 
+## Basics 
+
 Very first, start with Google's Developer guide,  
 [Android Developer Guide](https://developer.android.com/guide)
 
@@ -40,6 +42,7 @@ Keep up to date with news in the Android universe.
 [Navigation component](https://developer.android.com/guide/navigation/navigation-getting-started)
 
 - Reactive UI using LiveData and DataBinding
+
 
 
 ## Most used open source libraries
