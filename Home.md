@@ -35,6 +35,24 @@ Keep up to date with news in the Android universe.
 
 
 ## Architectures and Design Patterns 
+
+### Clean Architecture 
+Good approach to make software robust, maintainable, testable and flexible!
+Key ideas for this approach
+- Independent of Frameworks 
+- Testable 
+- Independent of UI
+- Independent of Database
+- Independent of any external agency
+
+Clean architecture deliver 
+
+It has single-directional dependency like this. 
+UI => Presenters => Use Cases => Entities
+
+![Clean Architecture](https://fernandocejas.com/assets/images/clean_architecture_clean_way_01.png)
+
+
 - Kotlin Coroutines for background operations
 [Asynchronous programming ](https://kotlinlang.org/docs/reference/coroutines-overview.html)
 
